@@ -1,0 +1,6 @@
+{
+  "env": "prod",
+  "tags": ["core"],
+  "limit": 2,
+  "delay": "15ms"
+}

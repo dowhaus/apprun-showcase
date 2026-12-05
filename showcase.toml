@@ -1,0 +1,4 @@
+env = "qa"
+tags = ["core", "backup"]
+limit = 4
+delay = "20ms"

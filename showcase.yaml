@@ -1,0 +1,7 @@
+env: staging
+tags:
+  - core
+  - media
+limit: 3
+delay: 25ms
+log-level: info
