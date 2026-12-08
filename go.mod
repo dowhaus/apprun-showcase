@@ -1,9 +1,9 @@
 module github.com/dowhaus/apprun-showcase
 
-go 1.27.4
+go 1.27.5
 
 require (
-	github.com/dowhaus/apprun v0.4.0
+	github.com/dowhaus/apprun v0.4.1
 	github.com/dowhaus/sets v0.2.0
 )
 
