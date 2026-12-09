@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.1.3](https://github.com/dowhaus/apprun-showcase/compare/v0.1.2...v0.1.3) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update go module directive to v1.27.5 ([#9](https://github.com/dowhaus/apprun-showcase/issues/9)) ([68f180d](https://github.com/dowhaus/apprun-showcase/commit/68f180daea0444de3954cd2ddcc3436509401b67))
+* **deps:** update module github.com/dowhaus/apprun to v0.4.1 ([#10](https://github.com/dowhaus/apprun-showcase/issues/10)) ([9ae7a9a](https://github.com/dowhaus/apprun-showcase/commit/9ae7a9a1b90779e84a183a9282eb6717bd75e077))
+
 ## [0.1.2](https://github.com/dowhaus/apprun-showcase/compare/v0.1.1...v0.1.2) (2026-12-08)
 
 
