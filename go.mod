@@ -3,7 +3,7 @@ module github.com/dowhaus/apprun-showcase
 go 1.27.5
 
 require (
-	github.com/dowhaus/apprun v0.6.0
+	github.com/dowhaus/apprun v0.7.0
 	github.com/dowhaus/sets v0.2.1
 )
 
