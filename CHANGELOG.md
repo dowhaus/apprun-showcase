@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.6](https://github.com/dowhaus/apprun-showcase/compare/v0.1.5...v0.1.6) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update module github.com/dowhaus/apprun to v0.7.0 ([#16](https://github.com/dowhaus/apprun-showcase/issues/16)) ([385d2ac](https://github.com/dowhaus/apprun-showcase/commit/385d2ace19e23f737d6e4b63ef22f3b434bed97b))
+
 ## [0.1.5](https://github.com/dowhaus/apprun-showcase/compare/v0.1.4...v0.1.5) (2026-12-10)
 
 
